@@ -23,13 +23,12 @@ class Solution {
         Collections.sort(arr);
 
         ListNode dummy = new ListNode(0);
-        ListNode temp = dummy;
+        ListNode ans = dummy;
 
-        for (int x : arr) {
-            temp.next = new ListNode(x);
-            temp = temp.next;
+        for(int i = 0; i<arr.size(); i++){
+            ans.next = new ListNode(arr.get(i));
+            ans = ans.next;
         }
-
         return dummy.next;
     }
 }
