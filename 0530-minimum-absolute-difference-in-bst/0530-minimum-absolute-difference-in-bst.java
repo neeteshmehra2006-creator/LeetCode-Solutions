@@ -17,7 +17,6 @@
 class Solution {
 
     List<Integer> li = new ArrayList<>();
-
     public void helper(TreeNode root) {
         if (root == null) {
             return;
@@ -28,7 +27,6 @@ class Solution {
     }
 
     public int getMinimumDifference(TreeNode root) {
-
         helper(root);
         int res = Integer.MAX_VALUE;
         for (int i = 1; i < li.size(); i++) {
