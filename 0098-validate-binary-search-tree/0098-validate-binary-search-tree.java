@@ -15,25 +15,16 @@
  */
 class Solution {
 
-    List<Integer>li = new ArrayList<>();
+    public boolean isValid(TreeNode root,long min,long max){
+        if(root == null)return true;
+        if(root.val < min || root.val > max)return false;
 
-    public List<Integer> inOrder(TreeNode root){
-        if(root != null){
-            inOrder(root.left);
-            li.add(root.val);
-            inOrder(root.right);
-        }
-        return li;
+        boolean left = isValid(root.left,min,(long)root.val-1);
+        boolean right = isValid(root.right,(long)root.val+1,max);
+
+        return left && right;
     }
-    
     public boolean isValidBST(TreeNode root) {
-      inOrder(root);
-
-      for(int i = 0; i<li.size()-1; i++){
-         if(li.get(i) >= li.get(i+1)){
-            return false;
-         }
-      }
-      return true; 
+      return isValid(root,Integer.MIN_VALUE,Integer.MAX_VALUE);  
     }
 }
