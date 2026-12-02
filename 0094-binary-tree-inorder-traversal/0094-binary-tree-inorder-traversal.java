@@ -14,19 +14,13 @@
  * }
  */
 class Solution {
-
-    public void isHelper(TreeNode root,List<Integer>li){
-        if(root == null){
-            return;
-        }
-        isHelper(root.left,li);
-        li.add(root.val);
-        isHelper(root.right,li);
-    }
-
+    List<Integer>li = new ArrayList<>();
     public List<Integer> inorderTraversal(TreeNode root) {
-      List<Integer>li = new ArrayList<>();
-      isHelper(root,li);  
-      return li;
+       if(root != null){
+         inorderTraversal(root.left);
+         li.add(root.val);
+         inorderTraversal(root.right);
+       }
+       return li;
     }
 }
