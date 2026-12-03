@@ -21,7 +21,7 @@ class Solution {
         q.offer(root);
 
         while (q.isEmpty() == false) {
-            int size = q.size();
+            int size = q.size(); //Current Queue
             List<Integer> cl = new ArrayList<>();
 
             while (size > 0) {
