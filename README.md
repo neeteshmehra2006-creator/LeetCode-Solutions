@@ -389,6 +389,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3798-largest-even-number](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/3798-largest-even-number) |
 | [3813-vowel-consonant-score](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/3813-vowel-consonant-score) |
 | [3856-trim-trailing-vowels](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/3856-trim-trailing-vowels) |
+| [3884-first-matching-character-from-both-ends](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 ## Matrix
 |  |
@@ -559,6 +560,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2465-number-of-distinct-averages](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/2465-number-of-distinct-averages) |
 | [2903-find-indices-with-index-and-value-difference-i](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/2903-find-indices-with-index-and-value-difference-i) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3884-first-matching-character-from-both-ends](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 ## Dynamic Programming
 |  |
 | ------- |
