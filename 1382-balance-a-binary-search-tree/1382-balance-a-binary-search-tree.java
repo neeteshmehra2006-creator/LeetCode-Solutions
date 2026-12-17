@@ -15,13 +15,12 @@
  */
 
 class Solution {
-    ArrayList<Integer> li = new ArrayList<>();
 
-    public ArrayList<Integer> inOrder(TreeNode root) {
+    public ArrayList<Integer> inOrder(TreeNode root,ArrayList<Integer>li) {
         if(root != null) {
-            inOrder(root.left);
+            inOrder(root.left,li);
             li.add(root.val);
-            inOrder(root.right);
+            inOrder(root.right,li);
         }
         return li;
     }
@@ -39,7 +38,8 @@ class Solution {
         return root;
     }
     public TreeNode balanceBST(TreeNode root) {
-        inOrder(root);
+        ArrayList<Integer> li = new ArrayList<>();
+        inOrder(root,li);
         return ConstructTree(li, 0, li.size()-1);
     }
 }
