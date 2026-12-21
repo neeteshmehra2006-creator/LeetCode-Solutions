@@ -249,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3894-traffic-signal-color](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3908-valid-digit-number](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/3908-valid-digit-number) |
 | [3982-sum-of-integers-with-maximum-digit-range](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/3982-sum-of-integers-with-maximum-digit-range) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Greedy
 |  |
 | ------- |
@@ -263,6 +264,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2706-buy-two-chocolates](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/2706-buy-two-chocolates) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3745-maximize-expression-of-three-elements](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/3745-maximize-expression-of-three-elements) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/neeteshmehra2006-creator/LeetCode-Solutions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Quicksort
 |  |
 | ------- |
