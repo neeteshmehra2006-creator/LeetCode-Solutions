@@ -10,23 +10,20 @@
  */
 class Solution {
     public ListNode swapPairs(ListNode head) {
-        ListNode dummy = new ListNode(0);
-        dummy.next = head;
-        ListNode temp = dummy;
+     ListNode dummy = new ListNode(0);
+     dummy.next = head;
+     ListNode temp = dummy;
 
-        while (temp.next != null && temp.next.next != null) {
-            ListNode first = temp.next;
-            ListNode second = temp.next.next;
+     while(temp.next != null && temp.next.next != null){
+        ListNode first = temp.next;
+        ListNode second = temp.next.next;
 
-            // Pointers swap ho rahe hain (values nahi)
-            first.next = second.next;
-            second.next = first;
-            temp.next = second;
+        first.next = second.next;
+        second.next = first;
+        temp.next = second;
 
-            // Next pair par move karne ke liye
-            temp = first;
-        } 
-
-        return dummy.next; 
+        temp = first;
+     }
+     return dummy.next;
     }
 }
