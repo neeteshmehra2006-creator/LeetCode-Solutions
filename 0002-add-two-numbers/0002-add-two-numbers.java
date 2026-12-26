@@ -8,51 +8,56 @@
  *     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
  * }
  */
-import java.math.BigInteger;
-
 class Solution {
+
+    public boolean isSingle(int ele){
+        int count = 0;
+
+        if(ele == 0) return true;
+
+        while(ele != 0){
+            count++;
+            ele = ele / 10;
+        }
+
+        return count == 1;
+    }
+
     public ListNode addTwoNumbers(ListNode l1, ListNode l2) {
 
-        ArrayList<Integer> a = new ArrayList<>();
-        ArrayList<Integer> b = new ArrayList<>();
-
-        while (l1 != null) {
-            a.add(l1.val);
-            l1 = l1.next;
-        }
-
-        while (l2 != null) {
-            b.add(l2.val);
-            l2 = l2.next;
-        }
-
-        Collections.reverse(a);
-        Collections.reverse(b);
-
-        String s1 = "";
-        String s2 = "";
-
-        while (a.size() != 0) {
-            s1 += a.remove(0);
-        }
-
-        while (b.size() != 0) {
-            s2 += b.remove(0);
-        }
-
-        BigInteger n1 = new BigInteger(s1);
-        BigInteger n2 = new BigInteger(s2);
-
-        BigInteger sum = n1.add(n2);
-
-        String s = sum.toString();
-
         ListNode dummy = new ListNode(0);
-        ListNode temp = dummy;
+        ListNode res = dummy;
+        int carry = 0;
 
-        for (int i = s.length() - 1; i >= 0; i--) {
-            temp.next = new ListNode(s.charAt(i) - '0');
-            temp = temp.next;
+        while(l1 != null || l2 != null){
+
+            int ele = carry;
+
+            if(l1 != null){
+                ele = ele + l1.val;
+                l1 = l1.next;
+            }
+
+            if(l2 != null){
+                ele = ele + l2.val;
+                l2 = l2.next;
+            }
+
+            if(isSingle(ele)){
+                res.next = new ListNode(ele);
+                carry = 0;
+            }
+            else{
+                int rem = ele % 10;
+                carry = ele / 10;
+                res.next = new ListNode(rem);
+            }
+
+            res = res.next;
+        }
+
+        if(carry != 0){
+            res.next = new ListNode(carry);
         }
 
         return dummy.next;
